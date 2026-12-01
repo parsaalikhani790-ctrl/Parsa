@@ -1,0 +1,9 @@
+# بعد از ساخت D1، مقدار database_id را با شناسه واقعی جایگزین کن.
+name = "golda-organic-test"
+pages_build_output_dir = "."
+compatibility_date = "2026-12-02"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "golda-products"
+database_id = "PASTE_DATABASE_ID_HERE"
